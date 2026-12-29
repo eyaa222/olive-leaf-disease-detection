@@ -1,0 +1,10 @@
+tensorflow>=2.17
+numpy
+pandas
+matplotlib
+scikit-learn
+opencv-python-headless
+pillow
+streamlit
+kagglehub
+jupyter
