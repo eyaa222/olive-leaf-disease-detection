@@ -1,0 +1,8 @@
+{
+  "model_file": "mobilenetv2.keras",
+  "size": 160,
+  "threshold": 0.68,
+  "test_accuracy_all": 0.9195402298850575,
+  "test_answered": 0.9195402298850575,
+  "test_accuracy_answered": 0.95
+}
