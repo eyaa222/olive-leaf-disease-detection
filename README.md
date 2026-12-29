@@ -4,7 +4,9 @@
 
 Project for the module **Foundations of Decision Theory (Deep Learning)**, class 3LBC-BI, Esprit School of Business.
 
-**Team:** _name 1, name 2, name 3, name 4 (to complete)_
+**Team:** Eya Lassidi, Doua Benrhouma, Eya Askri, Yassine Ghouma
+
+**Live demo:** https://olive-leaf-check.streamlit.app
 
 ## Results (same 522 test photos for all models)
 
